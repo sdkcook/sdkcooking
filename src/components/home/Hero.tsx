@@ -10,25 +10,7 @@ export function Hero() {
   return (
     <section className="relative h-screen w-full overflow-hidden">
       {/* Full-bleed photo */}
-      <div className="absolute inset-0">
-        <Image
-          src={HERO_IMAGE}
-          alt="Featured dish"
-          fill
-          priority
-          className="object-cover"
-          style={{ objectPosition: "center 30%" }}
-          sizes="100vw"
-        />
-        {/* Gradient overlay */}
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              "linear-gradient(to bottom, rgba(13,13,13,0.1) 0%, rgba(13,13,13,0.2) 40%, rgba(13,13,13,0.85) 100%)",
-          }}
-        />
-      </div>
+      <div className="absolute inset-0" style={{ background: "#0D0D0D" }} />
 
       {/* Text content */}
       <div className="relative h-full flex flex-col justify-end px-6 md:px-12 pb-16 md:pb-20">
@@ -52,7 +34,7 @@ export function Hero() {
               maxWidth: "16ch",
             }}
           >
-            Five years of cooking, shot by hand.
+            Eight years of cooking, shot by hand.
           </h1>
         </motion.div>
       </div>
